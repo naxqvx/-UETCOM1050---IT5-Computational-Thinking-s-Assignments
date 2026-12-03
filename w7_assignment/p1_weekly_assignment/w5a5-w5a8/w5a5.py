@@ -8,8 +8,8 @@ def first_appearance(num,lst):
         i: Vị trí xuất hiện đầu tiên của số cần tìm trong danh sách đã cho
         -1: Số cần tìm không ở trong danh sách đã cho
     '''
-    for i in range(len(a)):
-        if a[i]==num:
+    for i in range(len(lst)):
+        if lst[i]==num:
             return i
     return -1
 l=[int(v) for v in input().split()]
