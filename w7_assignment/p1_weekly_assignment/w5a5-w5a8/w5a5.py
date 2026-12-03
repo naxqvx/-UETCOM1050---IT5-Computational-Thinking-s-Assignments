@@ -1,9 +1,11 @@
 def first_appearance(num,lst):
     '''
     Hàm tìm vị trí xuất hiện đầu tiên của một số trong danh sách đã cho.
+    
     Các tham số:
         lst: Danh sách đã cho
         num: Số cần tìm
+        
     Các giá trị trả về:
         i: Vị trí xuất hiện đầu tiên của số cần tìm trong danh sách đã cho
         -1: Số cần tìm không ở trong danh sách đã cho
