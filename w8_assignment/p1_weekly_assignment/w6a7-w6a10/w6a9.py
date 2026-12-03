@@ -1,14 +1,20 @@
+def standardizing(str):
+    str=str.replace("{","")
+    str=str.replace("}","")
+    str=str.replace("'","")
+    str=str.replace("'","")
+    return str
 def inp(d):
-    line=input().split()
-    for pair in line:
-        splitter=pair.find(":")
-        key=pair[:splitter]
-        value=pair[splitter+1:]
-        d[key]=value
+    line=input()
+    line=standardizing(line)
+    splitter=line.find(":")
+    key=line[:splitter]
+    value=line[splitter+1:]
+    d[key]=value
     return d
-res = {}
-dict1 = {}
-dict2 = {}
+res={}
+dict1={}
+dict2={}
 dict1=inp(dict1)
 dict2=inp(dict2)
 for key,value in dict1.items():
@@ -18,4 +24,4 @@ for key,value in dict1.items():
 for key,value in dict2.items():
     if key not in res:
         res[key]=value
-print(sorted(res.items()))
+print(dict(sorted(res.items())))
