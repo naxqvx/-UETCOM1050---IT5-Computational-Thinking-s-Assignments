@@ -6,6 +6,8 @@ def gen_sieve():
             for j in range(i*i,int(1e6+5)+1,i):
                 sieve[j]=1
 def is_prime(num):
+    if num<0:
+        return False
     return True if sieve[num]==0 else False
 n=int(input())
 gen_sieve()
