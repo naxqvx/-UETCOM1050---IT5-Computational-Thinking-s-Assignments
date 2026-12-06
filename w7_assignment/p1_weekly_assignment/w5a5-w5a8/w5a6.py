@@ -12,6 +12,8 @@ def fact(num):
         TypeError: num không là kiểu số nguyên
         ValueError: num là số âm
     '''
+    if num<0:
+        return None
     if num<=1:
         return 1
     return num*fact(num-1)
