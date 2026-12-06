@@ -1,4 +1,4 @@
-def first_appearance(num,lst):
+def first_appearance(lst,num):
     '''
     Hàm tìm vị trí xuất hiện đầu tiên của một số trong danh sách đã cho.
     
@@ -16,4 +16,4 @@ def first_appearance(num,lst):
     return -1
 l=[int(v) for v in input().split()]
 k=int(input())
-print(first_appearance(k,l))
+print(first_appearance(l,k))
