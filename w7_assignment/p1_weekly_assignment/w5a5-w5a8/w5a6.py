@@ -5,12 +5,12 @@ def fact(num):
     Tham số:
         num: Số cần tính giai thừa của nó
         
-    Giá trị trả về:
-        Giai thừa của num (0!=1!=1)
+    Các giá trị trả về:
+        None nếu num âm
+        Giai thừa của num (0!=1!=1)         
         
     Các ngoại lệ:
         TypeError: num không là kiểu số nguyên
-        ValueError: num là số âm
     '''
     if num<0:
         return None
