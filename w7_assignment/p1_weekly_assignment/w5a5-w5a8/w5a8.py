@@ -11,7 +11,6 @@ def hamming_distance(num1,num2):
         
     Các ngoại lệ:
         TypeError: num1 hoặc num2 không phải số nguyên
-        ValueError: num1 hoặc num2 là số âm.
     '''
     return bin(num1^num2).count('1')
 x,y=map(int,input().split())
