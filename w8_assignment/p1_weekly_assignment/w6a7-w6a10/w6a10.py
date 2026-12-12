@@ -4,7 +4,7 @@ res=[]
 for i in range(len(l)):
     for j in range(i+1,len(l)):
         if l[i]+l[j]==k:
-            temp=[l[i]]
-            temp.append(l[j])
-            res.append(tuple(temp))
+            pair=[l[i]]
+            pair.append(l[j])
+            res.append(tuple(pair))
 print(sorted(res))
